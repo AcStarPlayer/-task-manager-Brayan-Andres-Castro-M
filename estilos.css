@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#otraCategoria {
+    display: none;
+}
+
+.lista {
+    margin-top: 20px;
+    display: grid;
+    gap: 10px;
+}
+
+.tarea {
+    padding: 10px;
+    border: 2px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hecha {
+    background: #d4edda;
+    text-decoration: line-through;
+}
+
+.urgente {
+    border-color: red;
+}
+
+.botones button {
+    margin-left: 5px;
+}

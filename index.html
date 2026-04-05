@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="estilos.css"> /* vincula el CSS */
+</head>
+<body>
+
+   <div class="app">
+
+    <h1>🧠 Task Manager</h1>
+
+    <!-- CONTADOR -->
+    <p>Tienes <span id="total">0</span> tareas</p>
+
+    <!-- FORMULARIO -->
+    <div class="formulario">
+
+        <input id="textoTarea" type="text" placeholder="Escribe una tarea">
+
+        <select id="categoria">
+            <option value="📚 Estudio">📚 Estudio</option>
+            <option value="💼 Trabajo">💼 Trabajo</option>
+            <option value="🏠 Hogar">🏠 Hogar</option>
+            <option value="otra">Otra...</option>
+        </select>
+
+        <input id="otraCategoria" type="text" placeholder="Nueva categoría">
+
+        <button id="agregarBtn">Agregar</button>
+
+        <span id="error"></span>
+
+    </div>
+
+    <!-- LISTA -->
+    <div id="listaTareas" class="lista"></div>
+
+    <button id="limpiar"> Limpiar completadas</button>
+
+</div>
+   
+    <script src="app.js"></script> /* SIEMPRE al final del body */ 
+
+</body>
+</html>
